@@ -324,7 +324,7 @@ a {
 .marquee {
     overflow: hidden;
     border-radius: 16px;
-    border: 1px solid rgba(2, 229, 250, 0.2);
+    /* border: 1px solid rgba(2, 229, 250, 0.2); */
     padding: 16px 0;
 }
 
@@ -417,6 +417,10 @@ a {
 .reveal-up.in-view {
     opacity: 1;
     transform: translateY(0);
+}
+
+.center {
+    text-align: center;
 }
 
 @keyframes marquee-left {
